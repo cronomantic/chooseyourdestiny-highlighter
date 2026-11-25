@@ -17,6 +17,7 @@ For ChooseYourDestiny 1.7.0: its compiler writes messages in the format the prob
 
 ### Changed
 - The `$cyd` problem matcher reads the compiler's new message format, with the place first and the path relative to the project (`ERROR [PARSER] dir/my game.cyd:12:5: ...`): it opens included files in other folders and paths with spaces, and takes the column too. The README's build task compiles the project open as the workspace
+- The release workflows use the versions of their actions that run on Node 24 (`actions/checkout@v5`, `actions/setup-node@v5`, `softprops/action-gh-release@v3`): GitHub deprecates Node 20
 
 ## [2.6.1] - 2026-10-31
 
