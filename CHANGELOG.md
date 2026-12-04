@@ -6,7 +6,7 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
-## [2.7.0] - 2026-11-06
+## [2.7.0] - 2026-12-04
 
 For ChooseYourDestiny 1.7.0: its compiler writes messages in the format the problem matcher now reads.
 
