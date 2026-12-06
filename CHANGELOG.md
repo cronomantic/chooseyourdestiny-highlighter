@@ -6,6 +6,9 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+### Added
+- Highlighting for `PALETTE` (changes one of the 16 colors) and `FADEIN` (brings the colors back after `FADEOUT`), of the `zxv` target
+
 ## [2.7.0] - 2026-12-04
 
 For ChooseYourDestiny 1.7.0: its compiler writes messages in the format the problem matcher now reads.

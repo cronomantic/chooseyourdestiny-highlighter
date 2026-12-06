@@ -426,7 +426,7 @@
 			"name": "support.function.display.cyd"
 		},
 		"keywords_color": {
-			"match": "(?i)\\b(INK|PAPER|BORDER|BRIGHT|FLASH|FADEOUT|FILLATTR|PUTATTR|CHARSET)\\b",
+			"match": "(?i)\\b(INK|PAPER|BORDER|BRIGHT|FLASH|FADEOUT|FADEIN|PALETTE|FILLATTR|PUTATTR|CHARSET)\\b",
 			"name": "support.function.color.cyd"
 		},
 		"keywords_sound": {

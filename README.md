@@ -14,7 +14,7 @@ Syntax highlighting for [ChooseYourDestiny](https://github.com/cronomantic/Choos
   - **Loops**: `WHILE`, `WEND`, `DO`, `UNTIL`, `FOR`, `NEXT`, `STEP`
   - **Options/Menus**: `OPTION`, `CHOOSE`, `MENUCONFIG`, `MENUKEY`, `MENUJOY`, `CLEAROPTIONS`
   - **Display**: `PRINT`, `CLEAR`, `CENTER`, `AT`, `PICTURE`, `DISPLAY`, `WINDOW`, `BLIT`, etc.
-  - **Colors**: `INK`, `PAPER`, `BORDER`, `BRIGHT`, `FLASH`, `FADEOUT`, `FILLATTR`, etc.
+  - **Colors**: `INK`, `PAPER`, `BORDER`, `BRIGHT`, `FLASH`, `FADEOUT`, `FADEIN`, `PALETTE`, `FILLATTR`, etc.
   - **Sound**: `SFX`, `TRACK`, `PLAY`, `LOOP`
   - **I/O**: `LOAD`, `SAVE`, `RAMLOAD`, `RAMSAVE`
 - Built-in functions: `INKEY()`, `RANDOM()`, `XPOS()`, `YPOS()`, `ISDISK()`, `KEMPSTON()`, `MIN()`, `MAX()`, `LASTPOS()`, `DATAEND()`, etc.
