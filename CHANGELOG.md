@@ -8,6 +8,7 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ### Added
 - Highlighting for `PALETTE` (changes one of the 16 colors) and `FADEIN` (brings the colors back after `FADEOUT`), of the `zxv` target
+- Highlighting for `SAMPLE` (plays a digitized sample) and `AYFX` (plays an AYFX effect), of the `zxv` target
 
 ## [2.7.0] - 2026-12-04
 

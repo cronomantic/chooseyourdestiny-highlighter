@@ -430,7 +430,7 @@
 			"name": "support.function.color.cyd"
 		},
 		"keywords_sound": {
-			"match": "(?i)\\b(SFX|TRACK|PLAY|LOOP)\\b",
+			"match": "(?i)\\b(SFX|SAMPLE|AYFX|TRACK|PLAY|LOOP)\\b",
 			"name": "support.function.sound.cyd"
 		},
 		"keywords_io": {
