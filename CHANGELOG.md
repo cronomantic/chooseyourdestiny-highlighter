@@ -6,6 +6,10 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [2.8.0] - 2026-12-13
+
+For the `zxv` target of ChooseYourDestiny (ZX-V).
+
 ### Added
 - Highlighting for `PALETTE` (changes one of the 16 colors) and `FADEIN` (brings the colors back after `FADEOUT`), of the `zxv` target
 - Highlighting for `SAMPLE` (plays a digitized sample) and `AYFX` (plays an AYFX effect), of the `zxv` target
